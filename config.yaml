@@ -26,11 +26,6 @@ repositories:
     name: api
     settings:
       has_wiki: true
-  - external_collaborators:
-      lukaszgryglicki: admin
-    name: apisnoopregexp
-    settings:
-      has_wiki: true
   - name: artwork
     teams:
       landscapers: write
@@ -224,16 +219,6 @@ repositories:
       tag-security-compliance-leads: write
       tag-workloads-foundation-leads: write
   - external_collaborators:
-      lukaszgryglicki: admin
-    name: contributors-world-map
-    settings:
-      has_wiki: true
-  - external_collaborators:
-      lukaszgryglicki: admin
-    name: count_kw
-    settings:
-      has_wiki: true
-  - external_collaborators:
       idvoretskyi: admin
     name: credits
   - external_collaborators:
@@ -247,11 +232,6 @@ repositories:
       huats: admin
       zuzannapn: write
     name: curriculum
-    settings:
-      has_wiki: true
-  - external_collaborators:
-      lukaszgryglicki: admin
-    name: da-patroni
     settings:
       has_wiki: true
   - teams:
@@ -640,11 +620,6 @@ repositories:
       bupd: maintain # Prasanth Baskar, TOC Mentoring Subproject co-chair
       Cali0707: maintain # Calum Murray, TOC Mentoring Subproject tech-lead
     name: mentoring
-  - external_collaborators:
-      lukaszgryglicki: admin
-    name: merge-sh-dbs
-    settings:
-      has_wiki: true
   - name: multi-cloud-provisioner
     settings:
       has_wiki: true
@@ -910,7 +885,6 @@ repositories:
       jeefy: admin
       joannalee333: write
       krook: write
-      lukaszgryglicki: admin
       nate-double-u: write
       phlax: write
       riaankleinhans: write
@@ -1054,14 +1028,12 @@ teams:
       - jeefy
     members:
       - AndreyKozlov1984
-      - lukaszgryglicki
   - name: landscapers
     maintainers:
       - jeefy
       - nate-double-u
     members:
       - AndreyKozlov1984
-      - lukaszgryglicki
       - castrojo
       - CNCF-Bot
   - name: clo-admins
