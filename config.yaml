@@ -116,7 +116,6 @@ repositories:
       TimBanks: maintain
       alexcontini: write
       alisondy: admin
-      ctorbin: read
       dmueller2001: write
       idvoretskyi: write
       jeefy: admin
@@ -903,10 +902,8 @@ repositories:
       castrojo: write
       chalin: write
       cjyabraham: admin
-      ctorbin: write
       cynthia-sg: write
       DPalilonis: write
-      Emily-Spady: write
       idvoretskyi: write
       jeefy: admin
       joannalee333: write
@@ -918,7 +915,6 @@ repositories:
       Swil78: write
       taylorwaggoner: admin
       tegioz: write
-      tinmatienzo: write
       tmmoore1: write
       vheric: maintain
       huats: write
@@ -1119,7 +1115,6 @@ teams:
       - hblixt
       - idunbarh
       - insidero
-      - jhoovermitre
       - menzenski
       - micnncim
       - paulliwog
@@ -1350,7 +1345,6 @@ teams:
       - castrojo
       - krook
     members:
-      - ChrisPlank
       - krumware
       - techmaharaj
     secret: false
