@@ -1832,6 +1832,25 @@
         "image": "abiodun-akanbi.jpg"
     },
     {
+        "name": "Abjal Shaik",
+        "bio": "<p>I am a Cloud Architect passionate about guiding organizations through successful cloud transformations. I specialize in developing and modernizing cloud-native applications, focusing on scalable and secure solutions for complex business problems. Approaching my work with a mindset of innovation, security, and efficiency, I view continuous learning and improvement as essential cornerstones of both my career and personal life.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Hyderabad, India",
+        "linkedin": "https://www.linkedin.com/in/abjal-shaik-a4ba5b67/",
+        "twitter": "",
+        "github": "https://github.com/abjal-shaik",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "https://www.credly.com/users/abjal-shaik.616a58ef/",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "abjal-shaik.jpg"
+    },
+    {
         "name": "Abraham Alfaro Sosa",
         "bio": "<p>Cloud Engineer at Amazon Web Services (AWS), specializing in deployment solutions. With a strong focus on Kubernetes and cloud-native technologies, helping customers in their cloud deployments.  Co-organizer of Kubernetes Community Days (KCD) Mexico and commitment to growing the cloud-native community in Latin America. Passion for knowledge sharing and community building in the Mexican cloud-native ecosystem. </p>",
         "company": "AWS",
@@ -8383,6 +8402,25 @@
         "image": "amr-amer-.jpg"
     },
     {
+        "name": "Amr Maged",
+        "bio": "<p>I am a Cloud Infrastructure, DevOps, and Network Engineer specializing in multi-cloud architectures and hybrid networking across AWS and Huawei Cloud. As a CNCF Kubestronaut holding all five Kubernetes certifications (KCNA, KCSA, CKA, CKAD, and CKS), I focus on cloud-native security, container orchestration, and disaster recovery.</p>",
+        "company": "",
+        "pronouns": "",
+        "location": "Cairo, Egypt ",
+        "linkedin": "https://www.linkedin.com/in/amr-magedd",
+        "twitter": "",
+        "github": "https://github.com/Pazzoka ",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "amr-maged.jpg"
+    },
+    {
         "name": "Amr Tarek Elboray",
         "bio": "<p>I’m a DevOps and Platform / Cloud Engineer specializing in CNCF technologies such as Kubernetes, Helm, Argo CD, Istio, and GitOps. I work with Azure DevOps and multi-cloud environments (GCP, Azure, AWS) and have strong experience with OpenShift. My focus is on CI/CD automation, infrastructure as code, and cloud-native security. </p>",
         "company": "",
@@ -14304,6 +14342,25 @@
         "image": "ashok-srirama.jpg"
     },
     {
+        "name": "Ashokoumar Alex",
+        "bio": "<p>I'm a Solution Architect with expertise in Java, DevOps, and Kubernetes, focusing on building scalable and reliable cloud-native applications. My areas of interest include container orchestration, microservices architecture, CI/CD, and infrastructure automation. I'm passionate about the CNCF ecosystem and enjoy exploring technologies that improve developer productivity, application resilience, and operational efficiency.</p>",
+        "company": "",
+        "pronouns": "",
+        "location": "Paris, Île-de-France, France",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/aashokoumar",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "phippy.jpg"
+    },
+    {
         "name": "Ashtuosh Kandpal",
         "bio": "<p>Ashutosh Kandpal is a Dehradun-based technology consultant, Microsoft-certified trainer, and self-taught programmer specializing in cloud-native and CNCF technologies. As the organizer of CNCG Dehradun, Ashutosh leads online and offline CNCF meetups, fostering innovation and community collaboration. He is a Kubestronaut, Azure cloud certified, and a course creator for platforms like KodeKloud, passionately bridging technology and social impact.</p>",
         "company": "Individual",
@@ -15860,6 +15917,41 @@
         ],
         "slack_id": "D0ACHUSESQL",
         "image": "azzeddine-lachgar.jpg"
+    },
+    {
+        "name": "BITLiutianyang BITLiutianyang",
+        "bio": "",
+        "company": "",
+        "pronouns": "",
+        "location": "",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/BITLiutianyang",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "category": [
+            "Mentee"
+        ],
+        "slack_id": "",
+        "image": "",
+        "mentorships": [
+            {
+                "role": "mentee",
+                "program": "lfx-2026-term1",
+                "organization": "openkruise",
+                "mentors_github_handles": [
+                    "zmberg",
+                    "sivanzcw"
+                ],
+                "start_date": "2026-03-02",
+                "end_date": "2026-05-29",
+                "project_title": "CNCF - OpenKruise: Rolling update for agent sandbox warm pool (2026 Term 1)",
+                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md#openkruise-rolling-update-for-agent-sandbox-warm-pool",
+                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/fdfeb5fd-0636-4f9a-a196-adc1ce3b7835"
+            }
+        ],
+        "lfid": "tianyang"
     },
     {
         "name": "Baba Prasad Pendyala",
@@ -18219,41 +18311,6 @@
         "image": "biswajit-nanda.jpg"
     },
     {
-        "name": "BITLiutianyang BITLiutianyang",
-        "bio": "",
-        "company": "",
-        "pronouns": "",
-        "location": "",
-        "linkedin": "",
-        "twitter": "",
-        "github": "https://github.com/BITLiutianyang",
-        "wechat": "",
-        "website": "",
-        "youtube": "",
-        "category": [
-            "Mentee"
-        ],
-        "slack_id": "",
-        "image": "",
-        "mentorships": [
-            {
-                "role": "mentee",
-                "program": "lfx-2026-term1",
-                "organization": "openkruise",
-                "mentors_github_handles": [
-                    "zmberg",
-                    "sivanzcw"
-                ],
-                "start_date": "2026-03-02",
-                "end_date": "2026-05-29",
-                "project_title": "CNCF - OpenKruise: Rolling update for agent sandbox warm pool (2026 Term 1)",
-                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md#openkruise-rolling-update-for-agent-sandbox-warm-pool",
-                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/fdfeb5fd-0636-4f9a-a196-adc1ce3b7835"
-            }
-        ],
-        "lfid": "tianyang"
-    },
-    {
         "name": "Björn Neuhaus",
         "bio": "<p>I’m a DevOps Engineer specializing in Kubernetes, Red Hat OpenShift, and platform engineering. My interests include cloud-native security, automation, DevSpaces, GitOps, and the practical use of AI in IT.</p>",
         "company": "SVA System Vertrieb Alexander GmbH",
@@ -19292,6 +19349,25 @@
         ],
         "slack_id": "",
         "image": "buglioni-thomas.jpg"
+    },
+    {
+        "name": "Bui Hoang Vinh",
+        "bio": "<p>I am a Cloud Engineer specializing in Platform-as-a-Service (PaaS), with a focus on designing, developing, and operating Database-as-a-Service (DBaaS) platforms on Kubernetes. I am passionate about cloud-native technologies, the Kubernetes ecosystem, and contributing to the adoption of CNCF projects to build scalable, reliable, and efficient cloud platforms.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Hanoi, Vietnam",
+        "linkedin": "https://www.linkedin.com/in/vinhbh/",
+        "twitter": "",
+        "github": "https://github.com/vinh-bh",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "bui-hoang-vinh.jpg"
     },
     {
         "name": "Burak Ovali",
@@ -22024,41 +22100,6 @@
         "image": "chris-wright.jpg"
     },
     {
-        "name": "chrisdeng",
-        "bio": "",
-        "company": "",
-        "pronouns": "",
-        "location": "",
-        "linkedin": "",
-        "twitter": "",
-        "github": "https://github.com/a932846905",
-        "wechat": "",
-        "website": "",
-        "youtube": "",
-        "category": [
-            "Mentee"
-        ],
-        "slack_id": "",
-        "image": "chrisdeng.jpg",
-        "mentorships": [
-            {
-                "role": "mentee",
-                "program": "lfx-2026-term1",
-                "organization": "openkruise",
-                "mentors_github_handles": [
-                    "abner-1",
-                    "placeboy"
-                ],
-                "start_date": "2026-03-02",
-                "end_date": "2026-05-29",
-                "project_title": "CNCF - OpenKruise: Progressive ConfigMap inplace reloading (2026 Term 1)",
-                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md#openkruise-progressive-configmap-inplace-reloading",
-                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/174fea66-b624-4642-8b07-5910176bee0d"
-            }
-        ],
-        "lfid": "chrisdeng"
-    },
-    {
         "name": "Christian A. Jacobsen",
         "bio": "<p>I'm a systems engineer working primarily in the low-level/embedded field, but with a passion for cloud native technology - particularly orchestration. I'm a big Rust advocate/evangelist (😊), hobby electrical engineer, CAD modeler, 3D-printer tinkerer, and avid fantasy book reader. I hope to see even tighter integration between the cloud native and embedded worlds, and I will strive to make that happen.</p>",
         "company": "Zivid",
@@ -22422,6 +22463,25 @@
         ],
         "slack_id": "Christoph Linse",
         "image": "christoph-linse.jpg"
+    },
+    {
+        "name": "Christoph Mantsch",
+        "bio": "<p>DevOps Engineer since 2020 by profession but as a hobby for much longer. Always willing to learn new technologies and get others aboard with cloud-native technologies.</p>",
+        "company": "RUNWAY36 GmbH",
+        "pronouns": "He/Him",
+        "location": "Eutingen im Gäu, Baden-Württemberg, Germany",
+        "linkedin": "https://www.linkedin.com/in/christoph-mantsch/",
+        "twitter": "",
+        "github": "https://github.com/cmantsch",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "U0CSVRCRR70",
+        "image": "christoph-mantsch.jpg"
     },
     {
         "name": "Christoph Vieweg",
@@ -26525,41 +26585,6 @@
         "image": "dawid-popiela.jpg"
     },
     {
-        "name": "ddc-baiye ddc-baiye",
-        "bio": "",
-        "company": "",
-        "pronouns": "",
-        "location": "",
-        "linkedin": "",
-        "twitter": "",
-        "github": "https://github.com/ddc-baiye",
-        "wechat": "",
-        "website": "",
-        "youtube": "",
-        "category": [
-            "Mentee"
-        ],
-        "slack_id": "",
-        "image": "ddcbaiye-ddcbaiye.jpg",
-        "mentorships": [
-            {
-                "role": "mentee",
-                "program": "lfx-2026-term1",
-                "organization": "kubeedge",
-                "mentors_github_handles": [
-                    "hongbingzhang",
-                    "shelley-baoyue"
-                ],
-                "start_date": "2026-03-02",
-                "end_date": "2026-05-29",
-                "project_title": "CNCF - KubeEdge: Enable and verify KubeEdge support on RISC-V (2026 Term 1)",
-                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md#enable-and-verify-kubeedge-support-on-risc-v-architecture",
-                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/5f891584-5ffa-4f7c-87ca-765962d2d467"
-            }
-        ],
-        "lfid": "ddcbaiye"
-    },
-    {
         "name": "Dean Shorter",
         "bio": "<p>Dean is a Senior Linux / DevOps Engineer with over 20 years of experience designing secure, scalable, and fault-tolerant cloud-native platforms across multiple industries. He specializes in Kubernetes, AWS, and Infrastructure as Code, with deep expertise in building and securing distributed systems in hybrid and multi-cloud environments. Dean has architected large-scale, microservices-based solutions supporting millions of users globally and led complex cloud migration initiatives. Passionate about automation and cloud-native security, he continues to experiment with Kubernetes and distributed systems through hands-on lab environments and real-world platform engineering challenges.</p>",
         "company": "MSQ DX",
@@ -27851,6 +27876,25 @@
         "lfid": "slashex"
     },
     {
+        "name": "Dhyanesh Reddy Bobbu",
+        "bio": "<p>I am a Senior DevOps Engineer and CNCF Kubestronaut (CKA, CKAD, CKS, KCNA, KCSA) with extensive experience designing and operating cloud-native platforms across AWS, GCP, Azure, bare-metal servers, and edge environments. I specialize in Kubernetes platform engineering, infrastructure architecture, cloud-native networking, GitOps-driven delivery, container security, and reliability engineering (SRE) using technologies such as Kubernetes (EKS, GKE, AKS, TKGI, TAS), Cilium, Istio, Argo CD, Prometheus, and OpenTelemetry. I thrive on solving complex production and networking challenges by building secure, automated, and scalable internal developer platforms. Passionate about automation and continuous learning, I love sharing cloud-native knowledge and contributing to the broader community.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Bengaluru, India",
+        "linkedin": "https://www.linkedin.com/in/dhyanesh-reddy-b-508798242/",
+        "twitter": "",
+        "github": "https://github.com/dhyanesh0596@gmail.com",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "Dhyanesh Reddy Bobbu",
+        "image": "dhyanesh-reddy-bobbu.jpg"
+    },
+    {
         "name": "Di Sun",
         "bio": "<p>I am a passionate technologist with a keen focus on Cloud Native Computing technologies. With expertise in Kubernetes, public and hybrid cloud architectures, and DevOps, I thrive in building scalable and resilient systems. I am also enthusiastic about the evolving fields of AI engineering and large language models (LLMs), leveraging them to innovate and create new solutions.</p>",
         "company": "",
@@ -28683,6 +28727,25 @@
         ],
         "slack_id": "",
         "image": "dmitri-vorosnin.jpg"
+    },
+    {
+        "name": "Dmitrii",
+        "bio": "<p>I’m a one-man-band security and cloud-native enthusiast who loves poking at and PoCing systems of all sorts. Always curious, hands-on, and looking for new ways to break and fix things, I specialize in Container Security and share my findings wherever i can. \nOutside of work, I’m still chasing clouds - whether I'm flying through the skies or gliding down the mountains on skis</p>",
+        "company": "Jet Infosystems",
+        "pronouns": "He/Him",
+        "location": "Moscow, Russian Federation",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/witchyx",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "U0CRZUFQNH5",
+        "image": "dmitrii.jpg"
     },
     {
         "name": "Dmitrii Baboshin",
@@ -30324,6 +30387,25 @@
         "image": "eduardo-alvarez-cruz.jpg"
     },
     {
+        "name": "Eduardo Belmonte",
+        "bio": "<p>DevOps Lead\nOver 14 years of experience in IT and infrastructure.\nI hold certifications in Linux.</p>",
+        "company": "Altvia",
+        "pronouns": "He/Him",
+        "location": "Lins, São Paulo, Brazil",
+        "linkedin": "https://www.linkedin.com/in/eduardo-belmonte-5b113677/",
+        "twitter": "",
+        "github": "https://github.com/EduardoBelmonte01",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "eduardo-belmonte.jpg"
+    },
+    {
         "name": "Eduardo César Accioly Colnago",
         "bio": "<p>Senior Backend Engineer | .NET | C# | Microservices</p>",
         "company": "Mottu",
@@ -31502,6 +31584,25 @@
         ],
         "slack_id": "",
         "image": "emil-hjelle.jpg"
+    },
+    {
+        "name": "Emiliano Spada",
+        "bio": "<p>I'm a Cloud Native Engineer and Python developer with a background in network engineering. I simply love Kubernetes and, above all, Linux. I have hands-on experience with Infrastructure as Code (IaC), security and troubleshooting at both the infrastructure and application levels. I like understanding how technologies work under the hood, working on my own open-source projects and contributing to others.</p>",
+        "company": "Spindox S.p.A.",
+        "pronouns": "He/Him",
+        "location": "Acate, Ragusa, Italy",
+        "linkedin": "https://www.linkedin.com/in/emiliano-spada/",
+        "twitter": "",
+        "github": "https://github.com/escomputers",
+        "wechat": "",
+        "website": "https://github.com/escomputers/cv",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "emiliano-spada.jpg"
     },
     {
         "name": "Emily Chen",
@@ -38753,6 +38854,25 @@
         "image": "ham-tran.jpg"
     },
     {
+        "name": "Hamdani Aziza",
+        "bio": "<p>I’m Aziza Hamdani, a Platform/DevOps Engineer at LI.FI, a cross-chain liquidity and bridge aggregation protocol handling 50 million transactions per day. To keep that scale running smoothly, I manage a multi-region fleet of four Amazon EKS clusters across multiple AWS accounts. My CNCF sweet spots are Kubernetes, GitOps with Argo CD, and Helm—including consolidating 59 hand-rolled charts into one platform-owned OCI chart—alongside OpenTofu/Terragrunt, KEDA, and Prometheus observability. Off the clock, I’m building a custom-operator-driven Kubernetes platform on Hetzner Cloud and launching a blog to document the journey.</p>",
+        "company": "Li.Fi",
+        "pronouns": "She/Her",
+        "location": "Tunis, Tunisia",
+        "linkedin": "https://www.linkedin.com/in/azza-hamdani/",
+        "twitter": "",
+        "github": "https://github.com/azzahamdani",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "hamdani-aziza.jpg"
+    },
+    {
         "name": "Hamdi Burak Usul",
         "bio": "<p>Senior Software Engineer at GAMS Software GmbH, specializing in the backend architecture of license servers and execution systems. With over six years of experience developing and deploying products on Kubernetes, I focus on building resilient, scalable cloud-native solutions. I also contribute to GAMSPy, bridging the gap between mathematical optimization and machine learning. Recently started blogging at https://mlopt.xyz</p>",
         "company": "GAMS Software GmbH",
@@ -39077,6 +39197,25 @@
             "Cilium"
         ],
         "image": "hans-kristian-flaatten.jpg"
+    },
+    {
+        "name": "Hans Ter Horst",
+        "bio": "<p>I'm Hans ter Horst, a Kubernetes engineer from the Netherlands, focused on platform engineering and cloud native infrastructure. I came to Kubernetes from a full-stack background in Java and Angular, with a growing focus on Kubernetes security. Most of what I know comes from hands-on experience in my multi-node homelab, running the latest cloud-native tools, and I share what I learn on my website.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Delden, OV, Netherlands",
+        "linkedin": "https://www.linkedin.com/in/hansth",
+        "twitter": "",
+        "github": "https://github.com/hansth",
+        "wechat": "",
+        "website": "https://hansterhorst.com",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "hans-ter-horst.jpg"
     },
     {
         "name": "Hany Ahmed",
@@ -42500,6 +42639,25 @@
         "image": "husam-ahmed-chaudhary.jpg"
     },
     {
+        "name": "Huseynagha Sadikhov",
+        "bio": "<p>I am a Middle DevOps Engineer at PASHA Life, based in Baku, Azerbaijan, specializing in Kubernetes, cloud-native infrastructure, and infrastructure automation. My professional experience includes managing production Kubernetes clusters, implementing GitOps with Argo CD and Helm, and building CI/CD pipelines. I also work with Prometheus, Terraform, Ansible, and Kubernetes security. As a Kubestronaut, I am passionate about continuous learning, open-source technologies, and sharing knowledge with the cloud-native community.</p>",
+        "company": "Pasha Life",
+        "pronouns": "He/Him",
+        "location": "Baku, Azerbaijan",
+        "linkedin": "https://www.linkedin.com/in/huseynagha-sadikhov-71271a209/",
+        "twitter": "",
+        "github": "https://github.com/huseynaga99",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "huseynagha-sadikhov.jpg"
+    },
+    {
         "name": "Husni Alhamdani",
         "bio": "<p>Husni is a CNCF Ambassador and a Sr. Site Reliability Engineer, where he is responsible for building and maintaining infrastructure platforms. In addition to these responsibilities, he primarily focuses on architecting Cloud-Native solutions. He also graduated from the LFX mentorship Program in 2022 (Kyverno Project) and in spare time, contributed to some CNCF Project like Kubernetes, OpenTelemetry, Istio, Cilium, KEDA.  He also founded Kubenesia (Indonesia's #1 Kubernetes & Cloud-Native Training Specialist) where he teach Kubernetes & Cloud-Native Technology.</p>",
         "company": "Kubenesia",
@@ -43377,6 +43535,25 @@
         ],
         "slack_id": "",
         "image": "igor-khoroshchenko.jpg"
+    },
+    {
+        "name": "Igor Loginov",
+        "bio": "<p>I'm a platform engineer with over 15 years in infrastructure and Kubernetes in production since 2019. I'm also a certified Scrum Master (PSM II) and bring agile practices to the teams I work with.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Novi Sad, Serbia",
+        "linkedin": "https://www.linkedin.com/in/evilgn0me/",
+        "twitter": "",
+        "github": "https://github.com/evilgn0me",
+        "wechat": "",
+        "website": "https://loginov.pw",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "igor-loginov.jpg"
     },
     {
         "name": "Igor Nikolovski",
@@ -45954,6 +46131,25 @@
         ],
         "slack_id": "U071SDWV6VB (please let me know if this is not correct, this is my \"member ID\")",
         "image": "jan-buijnsters.jpg"
+    },
+    {
+        "name": "Jan Christian Kaldestad",
+        "bio": "<p>I am a platform engineer based in Norway specializing in cloud-native infrastructure, infrastructure as code, and container security. I manage repeatable infrastructure with OpenTofu and Terragrunt while building, securing, and governing Kubernetes clusters using CNCF technologies including Kubernetes, Istio, Kyverno and the Prometheus/Grafana stack. Holding both CKS and CKAD certifications, I focus on automating reliable platform workflows and reducing operational friction.</p>",
+        "company": "Acos AS",
+        "pronouns": "He/Him",
+        "location": "Bergen, Norway",
+        "linkedin": "https://www.linkedin.com/in/jan-c-kaldestad-47892819",
+        "twitter": "",
+        "github": "https://github.com/janck76",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "jan-christian-kaldestad.jpg"
     },
     {
         "name": "Jan Laudahn",
@@ -48959,6 +49155,25 @@
         "image": "jinwoo-jeong.jpg"
     },
     {
+        "name": "Jinwoo Park",
+        "bio": "<p>I am a software engineer building public cloud services, inspired by a love for computer science that began in my childhood. Deeply interested in CNCF projects, I enjoy exploring how cloud-native technologies solve real-world infrastructure challenges. Above all, I hope to connect with like-minded peers and share meaningful experiences across the community.</p>",
+        "company": "Gabia",
+        "pronouns": "He/Him",
+        "location": "Yongin-si, Gyeonggi-do, South Korea",
+        "linkedin": "https://www.linkedin.com/in/jinwoo-park-wind/",
+        "twitter": "",
+        "github": "https://github.com/MathewPark",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "U0CSSDR4W0N",
+        "image": "jinwoo-park.jpg"
+    },
+    {
         "name": "Jinyong Mao",
         "bio": "",
         "company": "",
@@ -50145,6 +50360,25 @@
         ],
         "slack_id": "",
         "image": "jordan-tizley.jpg"
+    },
+    {
+        "name": "Jordi Jordan Navarro",
+        "bio": "<p>Software Engineer based in the Greater Barcelona Metropolitan Area with over two decades of software engineering experience. Passionate about technology in general, my technical background spans Java development, cloud architectures and AI. I am particularly focused on Linux & Kubernetes and the broader CNCF ecosystem. Always eager to explore emerging cloud-native tools and innovations, I enjoy building resilient, secure, and scalable systems</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "San Cugat del Vallés, Barcelona, Spain",
+        "linkedin": "https://www.linkedin.com/in/jordi-jordan-988ab87",
+        "twitter": "",
+        "github": "https://github.com/mr-jordan",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "jordi-jordan-navarro.jpg"
     },
     {
         "name": "Jordi Sensada Torres",
@@ -53762,6 +53996,25 @@
         "image": "kamlesh-nandlal-koladiya.jpg"
     },
     {
+        "name": "Kamran Biglari",
+        "bio": "<p>I'm Kamran Biglari, a Chief Cloud Engineer with 20 years experience of designing and running production platform, where I build tools that help engineering teams run AWS, Kubernetes and Terraform with more confidence.</p>",
+        "company": "Cloud Certainty",
+        "pronouns": "He/Him",
+        "location": "London, United Kingdom",
+        "linkedin": "https://www.linkedin.com/in/kamran-biglari/",
+        "twitter": "",
+        "github": "https://github.com/kamranbiglari",
+        "wechat": "",
+        "website": "https://kamranonline.uk",
+        "youtube": "",
+        "certdirectory": "https://certdirectory.io/profile/member-01a1fe84",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "U0CSWES51QU",
+        "image": "kamran-biglari.jpg"
+    },
+    {
         "name": "Kanan Alasgarli",
         "bio": "<p>I’m Kanan Alasgarli, a DevOps Engineer specializing in Kubernetes, Docker, Terraform, Vault, and CI/CD pipelines. With hands-on experience in cloud infrastructure, monitoring, and security, I focus on building scalable and secure systems. I hold multiple CNCF certifications, including CKA, CKAD, and CKS, along with HashiCorp Terraform Associate. Currently pursuing a Master’s in Cybersecurity, I share my insights on cloud-native technologies and DevOps best practices via my LinkedIn(https://www.linkedin.com/in/alasgarlikanan/)</p>",
         "company": "",
@@ -55517,6 +55770,25 @@
         "image": "kenn-albert-gravador.jpg"
     },
     {
+        "name": "Kenneth Ard, Jr.",
+        "bio": "<p>I am young dad from the USA. I am self-taught in Kubernetes form running it in my home lab. My dream is one day get into a cloud-engineering/devops role. </p>",
+        "company": "Novant Health",
+        "pronouns": "He/Him",
+        "location": "Lewisville, NC, United States",
+        "linkedin": "https://www.linkedin.com/in/kenneth-ard-406a07246",
+        "twitter": "",
+        "github": "https://github.com/Kenticles",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "kenneth-ard,-jr..jpg"
+    },
+    {
         "name": "Kenneth René Lund",
         "bio": "<p>I’m an IT professional from Norway located in the Oslo region, having focus on cybersecurity for the past several years. I’m an engaged tinkerer and generalist, but take special interest in infrastructure and networking projects.</p>",
         "company": "Telenor Cyberdefence",
@@ -56052,6 +56324,25 @@
         ],
         "slack_id": "",
         "image": "khaing-wyut-hmone.jpg"
+    },
+    {
+        "name": "Khaing Zin Zin",
+        "bio": "<p>I am a Cloud Native enthusiast who values continuous learning and hands-on experimentation in the Kubernetes ecosystem. I love exploring how distributed systems work, breaking down complex infrastructure problems, and designing automated, scalable solutions. Real-world problem solving and building with cloud-native technologies motivate me to keep growing in the ecosystem.</p>",
+        "company": "",
+        "pronouns": "She/Her",
+        "location": "Kuala Lumpur, Malaysia",
+        "linkedin": "https://www.linkedin.com/in/khaing-zin-zin-2a01161a4/",
+        "twitter": "",
+        "github": "https://github.com/Enihk",
+        "wechat": "",
+        "website": "https://www.khaingzinzin.website/",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "khaing-zin-zin.jpg"
     },
     {
         "name": "Khaja Ehteshamuddin Ahmed",
@@ -58496,6 +58787,25 @@
         "lfid": "kunaldev"
     },
     {
+        "name": "Kundan Kabra",
+        "bio": "<p>Kundan Kabra is a Kubernetes and cloud native architect who has designed and delivered production Kubernetes platforms for 50+ enterprises across industries. His CNCF focus areas are Kubernetes platform engineering, GitOps with Flux and Helm, Cluster API, Kubernetes security, and observability with Prometheus, Grafana, Loki and Jaeger. He specialises in AI on Kubernetes, with hands-on experience running LLM inference on on-prem, bare metal Kubernetes clusters, from GPU enablement to model serving. He regularly leads architecture design workshops, helping organisations build secure, private AI platforms on Kubernetes. Find him on X at @kundan_kabra.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Pune, Maharashtra, India",
+        "linkedin": "https://www.linkedin.com/in/kundan-kabra",
+        "twitter": "",
+        "github": "https://github.com/kunkab",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "U0CSY8NMA8L",
+        "image": "kundan-kabra.jpg"
+    },
+    {
         "name": "Kunshuai Zhu",
         "bio": "",
         "company": "",
@@ -58973,6 +59283,25 @@
         ],
         "slack_id": "",
         "image": "karlis-akots-gribulis.jpg"
+    },
+    {
+        "name": "Laafoudi Mohammed Amine",
+        "bio": "<p>I am a DevSecOps Engineer specializing in Cloud Native technologies, Kubernetes, and cloud infrastructure security, with a strong focus on building, securing, and operating scalable and resilient platforms. My expertise spans Kubernetes administration and security, containerization, CI/CD automation, Infrastructure as Code, and the integration of security throughout the software development lifecycle. As a Kubestronaut holding all five Kubernetes certifications, I demonstrate a strong commitment to technical excellence and continuous learning across the CNCF ecosystem. Passionate about open-source technologies, automation, and cloud-native security, I strive to bridge the gap between DevOps and cybersecurity, contribute to the community, and help organizations build secure, reliable, and production-ready cloud-native environments.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Bruz, Brittany, France",
+        "linkedin": "https://www.linkedin.com/in/mohammed-amine-laafoudi-299030180/",
+        "twitter": "",
+        "github": "https://github.com/amine-tech",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "laafoudi-mohammed-amine.jpg"
     },
     {
         "name": "Labdhi Gandhi",
@@ -62437,41 +62766,6 @@
         "image": "m.-syawal-saputra.jpg"
     },
     {
-        "name": "Maanvi Chetwani",
-        "bio": "",
-        "company": "",
-        "pronouns": "",
-        "location": "",
-        "linkedin": "",
-        "twitter": "",
-        "github": "https://github.com/Maanvi212006",
-        "wechat": "",
-        "website": "",
-        "youtube": "",
-        "category": [
-            "Mentee"
-        ],
-        "slack_id": "",
-        "image": "",
-        "mentorships": [
-            {
-                "role": "mentee",
-                "program": "lfx-2026-term3",
-                "organization": "meshery",
-                "mentors_github_handles": [
-                    "leecalcote",
-                    "hortison"
-                ],
-                "start_date": "2026-09-07",
-                "end_date": "2026-11-27",
-                "project_title": "CNCF - Meshery: BYOM: Adapter for AI and LLMs (2026 Term 3)",
-                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/03-Sep-Nov/README.md#byom-adapter-for-ai-and-llms",
-                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/51d95093-086a-4931-9e9f-c71d022f7a74"
-            }
-        ],
-        "lfid": "maanvichetwani"
-    },
-    {
         "name": "MAGNIM THIBAUT FREEDISCH BATALE",
         "bio": "",
         "company": "",
@@ -62541,6 +62835,41 @@
             }
         ],
         "lfid": "dmanika27"
+    },
+    {
+        "name": "Maanvi Chetwani",
+        "bio": "",
+        "company": "",
+        "pronouns": "",
+        "location": "",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/Maanvi212006",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "category": [
+            "Mentee"
+        ],
+        "slack_id": "",
+        "image": "",
+        "mentorships": [
+            {
+                "role": "mentee",
+                "program": "lfx-2026-term3",
+                "organization": "meshery",
+                "mentors_github_handles": [
+                    "leecalcote",
+                    "hortison"
+                ],
+                "start_date": "2026-09-07",
+                "end_date": "2026-11-27",
+                "project_title": "CNCF - Meshery: BYOM: Adapter for AI and LLMs (2026 Term 3)",
+                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/03-Sep-Nov/README.md#byom-adapter-for-ai-and-llms",
+                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/51d95093-086a-4931-9e9f-c71d022f7a74"
+            }
+        ],
+        "lfid": "maanvichetwani"
     },
     {
         "name": "Maciej Browarski",
@@ -68780,6 +69109,25 @@
         "image": "miang-xx.jpg"
     },
     {
+        "name": "Micha Guillet",
+        "bio": "<p>I’m a Platform Engineer based in Switzerland, driven by a passion for Kubernetes, OpenShift, and GitOps. I value continuous learning, embracing new challenges, and sharing knowledge to inspire others on their cloud-native journey.</p>",
+        "company": "",
+        "pronouns": "",
+        "location": "Frauenfeld, Switzerland",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/michaguillet",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "micha-guillet.jpg"
+    },
+    {
         "name": "Michael",
         "bio": "<p>I'm a DevOps engineer and cloud-native enthusiast with a strong interest in Kubernetes, CNCF technologies, and network security. I enjoy studying and experimenting with open-source tools from the CNCF ecosystem, especially those that help build reliable and secure infrastructure. I'm always eager to deepen my understanding of modern cloud-native patterns and stay up to date with evolving best practices. Programs like Kubestronaut are a great opportunity for me to grow and connect with the broader community.</p>",
         "company": "",
@@ -69313,6 +69661,25 @@
         ],
         "slack_id": "",
         "image": "michal-czajkowski.jpg"
+    },
+    {
+        "name": "Michal Rozanski",
+        "bio": "<p>I am a Solutions Architect specializing in Kubernetes, spanning open-source, commercial, and cloud-native solutions. I work closely with customers, providing professional expertise in building and managing container platforms that are reliable, secure, and ready to scale.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Warsaw, Poland",
+        "linkedin": "https://www.linkedin.com/in/rozanski-michal/",
+        "twitter": "",
+        "github": "https://github.com/rozanskimichal",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "michal-rozanski.jpg"
     },
     {
         "name": "Michal Virgovic",
@@ -70739,6 +71106,25 @@
         "image": "minse-park.jpg"
     },
     {
+        "name": "Minseok Kang",
+        "bio": "<p>I am a Software Engineer based in Seoul, South Korea, with a strong interest in Kubernetes, GitOps, observability, and the cloud native ecosystem. I am passionate about building reliable and scalable infrastructure. I enjoy exploring new technologies, improving my technical skills, and contributing to CNCF open source projects.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Seoul, South Korea",
+        "linkedin": "https://www.linkedin.com/in/minseok-kang",
+        "twitter": "",
+        "github": "https://github.com/neronkang",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "minseok-kang.jpg"
+    },
+    {
         "name": "Minsoo Park",
         "bio": "<p>My name is Minsoo Park, and I work as a DevOps engineer. I have a strong interest in Kubernetes and cloud-native technologies. I am focused on optimizing infrastructure and automation to build scalable systems across various cloud environments. I am continually striving for personal growth in my technical skills.</p>",
         "company": "BespinGlobal",
@@ -71228,6 +71614,25 @@
         "image": "mohamed-abdelgaied-atta.jpg"
     },
     {
+        "name": "Mohamed Abdulrahim Marioud Sulaiman",
+        "bio": "<p>Mohamed Marioud is a DevOps and DevSecOps Engineer based in Egypt, with over 3 years of experience in cloud infrastructure, automation, and container orchestration. He holds all five Kubernetes certifications: KCNA, KCSA, CKA, CKAD, and CKS. His areas of expertise include Kubernetes, AWS, Docker, Terraform, CI/CD, GitOps, and cloud-native security. He has hands-on experience designing, deploying, and managing cloud-native infrastructure using modern DevOps and DevSecOps practices. He is passionate about the CNCF ecosystem, continuous learning, and sharing knowledge with the cloud-native community.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Cairo, Egypt",
+        "linkedin": "https://linkedin.com/in/mohamed-marioud-a49882199",
+        "twitter": "",
+        "github": "https://github.com/marioud199",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "U0CSJ2Y527M",
+        "image": "mohamed-abdulrahim-marioud-sulaiman.jpg"
+    },
+    {
         "name": "Mohamed Al-Nafisa",
         "bio": "<p>DevOps & Cloud Engineer</p>",
         "company": "",
@@ -71699,6 +72104,25 @@
         "image": "mohamed-omar-skhiri.jpg"
     },
     {
+        "name": "Mohamed Osama",
+        "bio": "<p>Mohamed Osama is a Senior DevOps Engineer at VOIS (Vodafone Intelligent Services) in Egypt, and has previously worked in fintech at EFG Holding. He specializes in Kubernetes platform engineering on AWS EKS and Azure AKS, building infrastructure with Terraform/OpenTofu, autoscaling with Karpenter, and CI/CD with GitHub Actions and self-hosted ARC runners. His focus areas within the CNCF landscape include observability with Prometheus and the Grafana stack, and Kubernetes security with tools like Trivy Operator. He holds all five Kubernetes certifications (KCNA, KCSA, CKA, CKAD, CKS) along with AWS Solutions Architect Associate and Azure Administrator. He also develops and teaches a DevOps course to help engineers get started with cloud native technologies.</p>",
+        "company": "VOIS",
+        "pronouns": "He/Him",
+        "location": "Cairo, Cairo Governorate, Egypt",
+        "linkedin": "https://www.linkedin.com/in/mohamed-osama-67940a1b1?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "twitter": "",
+        "github": "https://github.com/mohammedd2510",
+        "wechat": "",
+        "website": "",
+        "youtube": "https://youtube.com/@mohamedosama-hw9hg?si=377_aYp_wtxiv1EF",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "mohamed-osama.jpg"
+    },
+    {
         "name": "Mohamed Oun",
         "bio": "<p>I am Mohamed Oun, an engineering student at ESPRIT specializing in cloud computing. I hold several professional certifications, including Red Hat System Administrator, Kubernetes Administrator, AWS Cloud Foundation, and Terraform Associate. I am proud to be recognized as a 'Kubestronaut,' being the second person in Tunisia to earn this distinction. I am also preparing for an exchange semester at IMT Atlantique in France to further enhance my expertise.</p>",
         "company": "",
@@ -71753,6 +72177,25 @@
         ],
         "slack_id": "",
         "image": "mohamed-ramy.jpg"
+    },
+    {
+        "name": "Mohamed Rhimi",
+        "bio": "<p>I'm a DevOps and Platform Engineer based in Sfax, Tunisia, running production Kubernetes on AWS, Azure, Google Cloud and Oracle Cloud. My focus is Kubernetes security and reliability: multi-tenant clusters with Istio, GitOps with Argo CD, and supply-chain security with Cosign and Trivy. I also run AI infrastructure on Kubernetes, serving LLMs with vLLM on GPU nodes.</p>",
+        "company": "OpsCatalyst",
+        "pronouns": "He/Him",
+        "location": "Sfax, Tunisia",
+        "linkedin": "https://www.linkedin.com/in/mohamed-rhimi/",
+        "twitter": "",
+        "github": "https://github.com/MeD1100",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "mohamed-rhimi.jpg"
     },
     {
         "name": "Mohamed Salem Ben Ataia",
@@ -75231,6 +75674,25 @@
         "lfid": "narharim"
     },
     {
+        "name": "Nariman Huseynov",
+        "bio": "<p>Nariman Huseynov is a DevOps and DevSecOps engineer focused on building secure, automated and reliable cloud native platforms. He specializes in Kubernetes and the CNCF ecosystem, with a focus on container orchestration, CI/CD automation and cluster security. As a Kubestronaut, he has earned the CKA, CKAD, CKS, KCNA and KCSA certifications. He is passionate about integrating security into every stage of the software delivery lifecycle and continues to deepen his expertise in cloud native technologies.</p>",
+        "company": "Datalead Consulting",
+        "pronouns": "He/Him",
+        "location": "Baku, Azerbaijan",
+        "linkedin": "https://www.linkedin.com/in/nariman-huseynov-a7355a2b5/",
+        "twitter": "",
+        "github": "https://github.com/ciedorin",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "nariman-huseynov.jpg"
+    },
+    {
         "name": "Nariman Imashev",
         "bio": "<p>I’m a DevOps engineer with experience in optimizing infrastructure and automating workflows. I enjoy building reliable systems and thrive on new challenges and continuous learning. Currently, my interests lie in Kubernetes security, system orchestration, GitOps, and cloud technologies. This ever-changing field pushes me to keep learning and growing as a DevOps professional.</p>",
         "company": "Kaspi.kz",
@@ -76625,6 +77087,44 @@
         ],
         "slack_id": "",
         "image": "nguyen-thanh-binh.jpg"
+    },
+    {
+        "name": "Nguyễn Văn Danh",
+        "bio": "<p>A young engineer with a strong desire to do big things in the field</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Tam Ky, Da Nang, Vietnam",
+        "linkedin": "https://www.linkedin.com/in/danhnvit2004/",
+        "twitter": "",
+        "github": "https://github.com/chesterdang",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "nguyen-van-danh.jpg"
+    },
+    {
+        "name": "Nguyễn Văn Trường Sơn",
+        "bio": "<p>I'm still working on it.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Da Nang, Vietnam",
+        "linkedin": "https://www.linkedin.com/in/son-truong-nguyen-6bbb87175",
+        "twitter": "",
+        "github": "https://github.com/GoGPenguin",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "nguyen-van-truong-son.jpg"
     },
     {
         "name": "Nguyễn Đức Dũng",
@@ -82381,6 +82881,25 @@
         "image": "pawel-piasek.jpg"
     },
     {
+        "name": "Payal Sharma",
+        "bio": "<p>Payal Sharma is an Enterprise Architect at Oracle specializing in cloud-native architecture, Kubernetes, and enterprise technology transformation. Her technical interests include container orchestration, platform engineering, cloud-native security, observability, and infrastructure automation. As a CNCF Kubestronaut, she combines an enterprise architecture perspective with cloud-native expertise to enable scalable, secure, and resilient technology ecosystems. She is an advocate for continuous learning, open-source innovation, and knowledge sharing within the technology community. \nBlogs:\n•\tDeploying ClickHouse on Oracle Kubernetes Engine with OCI Block Volume, Object Storage, and Automated Storage Tiering\n•\tFrom OKE Alerts to RCA Drafts: Building a Guardrailed OpenClaw Incident Assistant on OCI\n•\tBuilding Btrfs-Backed Storage on Oracle Kubernetes Engine: Manual and Automated Approaches\n•\tDeploying a Replicated M3DB Cluster on Oracle Kubernetes Engine with Grafana Observability \n•\tDeploying WebLogic Server on OKE with WKT UI: From Model to Running Domain \n•\tGlusterFS Integration with Oracle Kubernetes Engine \n•\tRecovering OKE Node Pool Upgrades from Stale Worker Image References \n•\tSteady Core, Serverless Burst: Building a Mixed OKE Cluster with Karpenter and Virtual Nodes \n•\tDeploy Cloud Native Batch Workloads Using Oracle Cloud Infrastructure Batch Service\n•\tDeploy Oracle Cloud Infrastructure Kubernetes Engine (OKE) using Advanced Terraform Modules\n•\tDeploy Oracle Cloud Infrastructure Kubernetes Engine (OKE) using Best Practices and Automation\n•\tCreate Oracle Cloud Infrastructure Kubernetes Engine Cluster using Terraform \n•\tMigrate Bare Metal GPU Nodes to OKE as Self-Managed Nodes using an OCI Stack \n•\tResolve Boot Failures After Shape Change on OCI Linux Instances \n•\tManage OCI Kubernetes Engine with Different Capacity Types and Resolve Common Issues on Preemptible Nodes\n</p>",
+        "company": "Oracle",
+        "pronouns": "She/Her",
+        "location": "Calgary, Alberta, Canada",
+        "linkedin": "https://www.linkedin.com/in/payalsharma25",
+        "twitter": "",
+        "github": "https://github.com/Payalsharma2512",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "payal-sharma.jpg"
+    },
+    {
         "name": "Peace Sandy",
         "bio": "",
         "company": "",
@@ -83597,6 +84116,25 @@
         "image": "phoo-phoo-thet-lyar-tun.jpg"
     },
     {
+        "name": "Phùng Hoàng Long",
+        "bio": "<p>Hoàng Long is a Cloud Engineer based in Hà Nội, Việt Nam. He is passionate about designing, building, and optimizing cloud-native infrastructure that is scalable and reliable. He turns complex systems into simple, automated, and well-monitored platforms, and he keeps learning new technologies that help teams ship faster and sleep better.\n\nAway from the keyboard, he is a cat person, a badminton player, and a Rose lover.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Hanoi, Vietnam",
+        "linkedin": "https://www.linkedin.com/in/phungonthecloud/",
+        "twitter": "",
+        "github": "https://github.com/hlphung2710",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "phung-hoang-long.jpg"
+    },
+    {
         "name": "Phạm Tiến Thuận",
         "bio": "<p>Phạm Tiến Thuận is a software engineer based in Hanoi, Vietnam. He works with Kubernetes and cloud-native infrastructure, including platforms for AI workloads. His interests include automation, platform reliability, and improving developer workflows.</p>",
         "company": "Viettel Networks",
@@ -83957,6 +84495,25 @@
         ],
         "slack_id": "",
         "image": "piotr-pabis.jpg"
+    },
+    {
+        "name": "Piotr Popieluch",
+        "bio": "<p>Platform engineer.  Fan of GitOps, automation and alerts that actually mean something.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Amsterdam, Noord-Holland, Netherlands",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/piotr1212",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "piotr-popieluch.jpg"
     },
     {
         "name": "Piotr Prusaczyk",
@@ -88810,6 +89367,25 @@
         "image": "razel-armada.jpg"
     },
     {
+        "name": "Raúl García Díaz",
+        "bio": "<p>I started my cloud native journey as a Kubernetes cluster administrator with very little prior experience, deploying customer applications alongside stacks such as Istio, Prometheus and Argo CD. In that role I earned my first CNCF certification, the CKA. In my current position I've gone a step further: beyond operating clusters, I build them from scratch, provision infrastructure with Infrastructure as Code and Ansible, dig into Kubernetes internals and connect clusters to the outside world, which led me to earn the rest of the certifications and become a Kubestronaut. My main areas of interest are Kubernetes internals, networking, automation and observability. You can find me on LinkedIn: https://www.linkedin.com/in/raul-garcia-diaz/</p>",
+        "company": "Apipana.io",
+        "pronouns": "He/Him",
+        "location": "La Zubia, Granada, Spain",
+        "linkedin": "https://www.linkedin.com/in/raul-garcia-diaz/",
+        "twitter": "",
+        "github": "https://github.com/raulgd99",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "raul-garcia-diaz.jpg"
+    },
+    {
         "name": "Reddy Shanmukha Sandeep",
         "bio": "<p>I am a  Platform Reliability Engineer with over 10 years of experience designing and operating cloud-native platforms across GCP, AWS, and VMware environments. As a CNCF Kubestronaut (CKA, CKAD, CKS, KCNA, KCSA), I specialize in Kubernetes platform engineering, GitOps-driven delivery, container security, and reliability engineering using technologies such as Kubernetes (GKE, TKGI, TAS), ArgoCD, Terraform, and Prometheus. I am passionate about enabling secure, scalable, and automated developer platforms while continuously contributing to the cloud-native ecosystem</p>",
         "company": "HCL Technologies",
@@ -92289,6 +92865,25 @@
         "image": "ruben-knaus.jpg"
     },
     {
+        "name": "Ruben Rodriguez",
+        "bio": "<p>I'm Ruben Rodriguez, a Senior Cloud & Platform Engineer, open-source enthusiast, and self-proclaimed geek samurai passionate about Kubernetes and the cloud-native ecosystem.\nI enjoy designing and operating scalable, resilient cloud platforms, working across Kubernetes, containers, infrastructure automation, CI/CD, and observability. I'm particularly interested in the intersection of Platform Engineering and Site Reliability Engineering (SRE), applying automation, reliability, and continuous improvement to build better platforms and empower developers.\nA long-time Linux enthusiast, I'm always curious about emerging technologies, exploring the CNCF landscape, experimenting with self-hosted projects, and discovering new ways to make infrastructure more reliable and engineering more enjoyable.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "León, León, Spain",
+        "linkedin": "https://www.linkedin.com/in/rubensrc",
+        "twitter": "",
+        "github": "https://github.com/ruben-rodriguez",
+        "wechat": "",
+        "website": "https://ruben-rodriguez.github.io/",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "@Ruben",
+        "image": "ruben-rodriguez.jpg"
+    },
+    {
         "name": "Rudraksh Pareek",
         "bio": "",
         "company": "",
@@ -93371,6 +93966,25 @@
                 "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/5c4a200d-b81e-4332-bea6-50120fbf28b4"
             }
         ]
+    },
+    {
+        "name": "Sadyr",
+        "bio": "<p>I am Sadyr Sauytov, a Cloud Engineer at PS Cloud Services based in Almaty, Kazakhstan, with a  background in Linux infrastructure, OpenStack, and Ceph. My focus in the CNCF ecosystem includes Kubernetes administration and security, observability with Prometheus, and high-availability networking. I am also a Red Hat Certified Architect (RHCA) and spoke at DevOpsDays Almaty 2026 about scaling S3 load balancing with BGP Anycast and HAProxy. I am going to in future share some staff related my field  on my blog at https://sadyr.com.</p>",
+        "company": "PS Cloud Services",
+        "pronouns": "He/Him",
+        "location": "Almaty, Kazakhstan",
+        "linkedin": "https://www.linkedin.com/in/sadyrsauytov",
+        "twitter": "",
+        "github": "https://github.com/Sadyr",
+        "wechat": "https://web.wechat.com/sadyr0012",
+        "website": "https://sadyr.com",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "sadyr.jpg"
     },
     {
         "name": "Sadık Kılıç",
@@ -99143,6 +99757,25 @@
         "image": "sheng-yang-chen.jpg"
     },
     {
+        "name": "Shengcong Lin",
+        "bio": "<p>I am a Japan-based infrastructure engineer specializing in cloud-native technologies. My primary responsibilities include providing internal technical support and building and maintaining our knowledge base. I am also actively deepening my expertise in this field and aim to share the insights I gain not only within the company but also with the broader technical community.</p>",
+        "company": "NTT DOCOMO SOLUTIONS, Inc.",
+        "pronouns": "He/Him",
+        "location": "Tokyo, Japan",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/I don't have an account",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "U0CSMNPJS5Q",
+        "image": "shengcong-lin.jpg"
+    },
+    {
         "name": "Sherif Ibrahim Sakr",
         "bio": "<p>I am a DevOps and Cloud Engineer specializing in Kubernetes, cloud-native technologies, platform security, and automation, with hands-on experience managing enterprise containerized environments. My focus areas include Kubernetes security, cloud engineering, observability, CI/CD, and DevSecOps, alongside growing interests in machine learning, AI-driven automation, and autonomous systems. I am passionate about combining cloud-native technologies and AI to improve automation, power intelligent analytics, and build smarter, scalable, and resilient platforms. I continue expanding my expertise across the CNCF ecosystem and emerging intelligent infrastructure technologies.</p>",
         "company": "NHCI",
@@ -102099,6 +102732,25 @@
         "lfid": "snehilshah"
     },
     {
+        "name": "Soe Wai Lin",
+        "bio": "<p>Currently I am working as Cloud Infra Engineer almost 2 years in related role. Mostly focus on K8s, Prometheus, Otel, etc.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Petaling Jaya, Selangor, Malaysia",
+        "linkedin": "https://www.linkedin.com/in/soe-wai-lin/",
+        "twitter": "",
+        "github": "https://github.com/soe-wai-lin",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "soe-wai-lin.jpg"
+    },
+    {
         "name": "Soe Ya Htet",
         "bio": "<p>I’m a Solution Architect at a leading farm insurance company in Singapore. Passionate about cloud technologies, I’m continuously learning and expanding my expertise in cloud architecture. I enjoy collaborating with teams to drive digital transformation and efficiency.</p>",
         "company": "",
@@ -102294,7 +102946,7 @@
     {
         "name": "Sonali Srivastava",
         "bio": "<p>Sonali Srivastava is a Senior Developer Advocate at Improving and Co-Chair of KubeCon India 2026. She started her tech journey a decade ago as a Linux system administrator, then moved into software development and developer advocacy. As a developer advocate, her work focuses on Kubernetes security, AI governance, and the attack surface of AI agents, and she shares it through proofs of concept, blogs, demos, tutorials, and videos. She helped create the <a href=\"https://github.com/cncf/toc/blob/main/tags/tag-developer-experience/initiatives/state-of-ai-assisted-development/WHITEPAPER.md\">State of AI Assisted Development whitepaper</a> for CNCF TAG Developer Experience.</p><p>Sonali believes in the CNCF's commitment to inclusion, kindness, and respect, and she puts it into practice as an organizer of the <a href=\"https://community.cncf.io/women-in-cloud-native/\">CNCF Women in Cloud Native Community Group</a>. She is working to bring Women in Cloud Native to every KubeCon and KCD, so that welcoming spaces are a standard part of community events rather than an exception. That belief also shapes her podcast, The Human Cost, which celebrates the journeys of humans.</p><p>Sonali created LFS255: Mastering Kubernetes Security with Kyverno, a Linux Foundation course. She speaks at KubeCon India, SOSS Community Day, Kubernetes Community Days, and FOSS United, and she has contributed to systemd through an Outreachy internship and to open source documentation.</p><p><strong>Why Sonali is excited to be an ambassador:</strong> The CNCF's vision of making cloud native ubiquitous only works if everyone can find a place in the community. As an ambassador, she will carry that inclusive culture into more CNCF events, mentor newcomers and underrepresented groups, and make cloud-native security and AI-assisted development practical and accessible to all.</p>",
-        "company": "Improving", 
+        "company": "Improving",
         "pronouns": "She/Her",
         "location": "Mumbai, Maharashtra, India",
         "linkedin": "https://www.linkedin.com/in/sonali-srivastava-530782ab/",
@@ -103523,6 +104175,25 @@
         "image": "stefan-peer.jpg"
     },
     {
+        "name": "Stefan Schüffler",
+        "bio": "<p>I'm Stefan, a software- and DevSecOps engineer with a deep passion for data protection and data security. My focus is on developing scalable, reliable, secure, and cost-effective infrastructures, and I enjoy combining modern AI-powered solutions with my more than 25 years of experience as the founder and CTO of softgarden.com.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Saarbrücken, Germany",
+        "linkedin": "https://www.linkedin.com/in/stefan-sch%C3%BCffler/",
+        "twitter": "",
+        "github": "https://github.com/schueffi",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "https://certdirectory.io/profile/stefan-schueffler",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "stefan-schuffler.jpg"
+    },
+    {
         "name": "Stefan Talen",
         "bio": "<p>I'm a software developer with special interests in infrastructure and DevOps.</p>",
         "company": "",
@@ -103540,6 +104211,25 @@
         ],
         "slack_id": "",
         "image": "stefan-talen.jpg"
+    },
+    {
+        "name": "Stefan Van Loenhout",
+        "bio": "<p>Developer experience and platform engineer with a keen interest in security, building paved paths, CI/CD and self-service tooling that keep developers productive. I deploy everything with Helmfile, on AKS at work and on my home k3s cluster with Traefik and Longhorn. I believe the best platform is an invisible one. Always happy to meet fellow cloud native practitioners at KubeCon.</p>",
+        "company": "",
+        "pronouns": "",
+        "location": "Delft, South Holland, Netherlands",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/Loenhoet",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "stefan-van-loenhout.jpg"
     },
     {
         "name": "Stefano Lazzaro",
@@ -105596,6 +106286,25 @@
         ],
         "slack_id": "",
         "image": "syamanthaka-jayanth-kajjam.jpg"
+    },
+    {
+        "name": "Sydney Clark",
+        "bio": "<p>Sydney specializes in all things platform.</p>",
+        "company": "",
+        "pronouns": "",
+        "location": "Cincinnati, OH, United States",
+        "linkedin": "https://www.linkedin.com/in/sydneyc",
+        "twitter": "",
+        "github": "https://github.com/sydclk",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "sydney-clark.jpg"
     },
     {
         "name": "Syed Alif Khan",
@@ -108400,6 +109109,25 @@
         "image": "thorsten-habich.jpg"
     },
     {
+        "name": "Thorsten Schifferdecker",
+        "bio": "<p>Big Data engineer with a passion for Kubernetes and cloud-native infrastructure and toolset. I love open source and automating everything, from clusters to infrastructure as code. I regularly attend local CNCF meetups and KubeCon EU, and I enjoy both contributing to and learning from the community.</p>",
+        "company": "SVA System Vertrieb Alexander GmbH",
+        "pronouns": "He/Him",
+        "location": "Nuremberg, Germany",
+        "linkedin": "https://www.linkedin.com/in/thorsten-schifferdecker/",
+        "twitter": "",
+        "github": "https://github.com/curx",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "thorsten-schifferdecker.jpg"
+    },
+    {
         "name": "Thuan Le",
         "bio": "<p>I am working as an SRE and maintain the infrastructure on public cloud. My main expertise focuses on public cloud, Linux, automation.</p>",
         "company": "National Australia Bank",
@@ -110199,6 +110927,25 @@
         "image": "tran-kien.jpg"
     },
     {
+        "name": "Tran Minh Duc",
+        "bio": "<p>I’m a Cloud Engineer focused on building Platform-as-a-Service (PaaS) solutions and working with cloud-native technologies such as Kubernetes, containers, and cloud infrastructure. I’m also interested in AI agents, agentic systems, and GPU orchestration in Kubernetes to support AI workloads.\nI enjoy exploring the CNCF ecosystem, building scalable platforms, and keeping up with emerging technologies. Always eager to learn, experiment, and share knowledge with the community.</p>",
+        "company": "Viettel Networks",
+        "pronouns": "He/Him",
+        "location": "Hanoi, Vietnam",
+        "linkedin": "https://www.linkedin.com/in/duc-tran-8ba58a175",
+        "twitter": "",
+        "github": "https://github.com/ductran17",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "https://certdirectory.io/profile/certdirectory.io/profile/duc-tran",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "tran-minh-duc.jpg"
+    },
+    {
         "name": "Tran Trung Nam",
         "bio": "<p>I am a dedicated DevOps Engineer with a deep passion for Kubernetes and cloud-native technologies. I thrive on designing resilient system architectures that solve complex problems, leveraging the power of CNCF projects. My toolkit includes favorites like GitLab CI, Argo CD, Harbor, Rook, Cilium, Prometheus/Grafana, and the ELK stack. Beyond the technical, I am driven by a desire to share knowledge, contribute to the community, and stay at the cutting edge of innovation.</p>",
         "company": "",
@@ -110350,6 +111097,25 @@
         ],
         "slack_id": "",
         "image": "truong-van-loc.jpg"
+    },
+    {
+        "name": "Trần Mạnh Cường",
+        "bio": "<p>Hi everyone! I’m a Full-Stack Software Engineer specializing in Java and Node.js, with a strong passion for DevOps, cloud computing, and the CNCF ecosystem. My experience spans application development and cloud-native infrastructure, with a particular focus on Kubernetes, automation, and security. I’m passionate about designing scalable, reliable systems and improving the way applications are built, deployed, and operated. As a Kubestronaut, I look forward to sharing practical insights, exchanging ideas, and contributing to the cloud-native community.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Quy Nhon, Gia Lai, Vietnam",
+        "linkedin": "https://www.linkedin.com/in/cuong-tran-manh-82163726a/",
+        "twitter": "",
+        "github": "https://github.com/TranManhCuongQN",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "https://certdirectory.io/profile/certdirectory.io/profile/steve-tran",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "tran-manh-cuong.jpg"
     },
     {
         "name": "Trần Mỹ Phú Lâm",
@@ -113733,6 +114499,25 @@
         "image": "vinothkumar-kuppusamy.jpg"
     },
     {
+        "name": "Vipindas T",
+        "bio": "<p>I’m a Staff Technical Support Engineer at ServiceNow, specializing in Kubernetes, cloud-native technologies, and data platforms. I work closely with customers to troubleshoot complex technical challenges and help them build, operate, and maintain reliable, scalable, and resilient systems.\n\nBefore joining ServiceNow, I worked with Cloudera, TCS, Thomson Reuters, and Capgemini, where I gained extensive hands-on experience with enterprise open-source technologies, distributed systems, and container platforms. I’m passionate about Kubernetes, cloud-native ecosystems, open-source technologies, and sharing practical knowledge with the community.</p>",
+        "company": "ServiceNow",
+        "pronouns": "He/Him",
+        "location": "Kannur, Kerala, India",
+        "linkedin": "https://www.linkedin.com/in/vipindas-t-28900b28/",
+        "twitter": "",
+        "github": "https://github.com/vipindas-t",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "vipindas-t.jpg"
+    },
+    {
         "name": "Viranson Hounnouvi",
         "bio": "<p>As a Platform and DevSecOps Engineer, I have deep expertise in Kubernetes and implementing cloud-native environments. I specialize in building robust, scalable, and secure infrastructures and automating software supply chains using DevSecOps and GitOps principles. I'm passionate about technical challenges and continuous learning, always seeking new solutions to optimize processes and enhance security.</p>",
         "company": "",
@@ -114892,6 +115677,25 @@
         ],
         "slack_id": "",
         "image": "victor.jpg"
+    },
+    {
+        "name": "Víctor Creus González",
+        "bio": "<p>Victor Creus is a DevOps Engineer based in Spain specializing in Kubernetes, cloud-native infrastructure, and observability. He holds all five CNCF Kubestronaut certifications (CKA, CKAD, CKS, KCNA, and KCSA) and works extensively with Kubernetes clusters, Helm, Terraform, Ansible, and monitoring stacks. He is passionate about infrastructure automation, developer tooling, and building resilient, secure cloud-native platforms.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Sabadell, Catalonia, Spain",
+        "linkedin": "https://www.linkedin.com/in/victor-creus-gonzalez/",
+        "twitter": "",
+        "github": "https://github.com/creusvictor",
+        "wechat": "",
+        "website": "https://creusvictor.vercel.app/",
+        "youtube": "",
+        "certdirectory": "https://certdirectory.io/profile/victor-creus-gonzalez",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "U08N2EJJY6L",
+        "image": "victor-creus-gonzalez.jpg"
     },
     {
         "name": "Võ Minh Vô",
@@ -116828,75 +117632,6 @@
             }
         ],
         "lfid": "raywu97"
-    },
-    {
-        "name": "xioshark",
-        "bio": "",
-        "company": "",
-        "pronouns": "",
-        "location": "",
-        "linkedin": "",
-        "twitter": "",
-        "github": "https://github.com/Xio-Shark",
-        "wechat": "",
-        "website": "",
-        "youtube": "",
-        "category": [
-            "Mentee"
-        ],
-        "slack_id": "",
-        "image": "",
-        "mentorships": [
-            {
-                "role": "mentee",
-                "program": "gsoc-2026",
-                "organization": "openkruise",
-                "mentors_github_handles": [
-                    "airanthem",
-                    "furykerry"
-                ],
-                "start_date": "2026-05-25",
-                "end_date": "2026-08-30",
-                "project_title": "Alternative Progressive Delivery for Deployment in OpenKruise Rollout",
-                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/summerofcode/2026.md#alternative-progressive-delivery-of-deployment-without-changing-strategy-to-recreate",
-                "platform_url": "https://summerofcode.withgoogle.com/organizations/cncf/projects/details/ALTS73J5"
-            }
-        ]
-    },
-    {
-        "name": "xliuqq xliuqq",
-        "bio": "",
-        "company": "",
-        "pronouns": "",
-        "location": "",
-        "linkedin": "",
-        "twitter": "",
-        "github": "https://github.com/xliuqq",
-        "wechat": "",
-        "website": "",
-        "youtube": "",
-        "category": [
-            "Mentee"
-        ],
-        "slack_id": "",
-        "image": "xliuqq-xliuqq.jpg",
-        "mentorships": [
-            {
-                "role": "mentee",
-                "program": "lfx-2026-term1",
-                "organization": "fluid-cloudnative",
-                "mentors_github_handles": [
-                    "syspretor",
-                    "cheyang"
-                ],
-                "start_date": "2026-03-02",
-                "end_date": "2026-05-29",
-                "project_title": "CNCF - Fluid: Extend cache runtime interface for full data lifecycle (2026 Term 1)",
-                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md#extend-cache-runtime-interface-to-support-full-data-lifecycle-and-in-place-operations",
-                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/44b75328-8f4b-48f0-a4d5-c8c6d5e86a0a"
-            }
-        ],
-        "lfid": "xliuqq"
     },
     {
         "name": "Xu Wang",
@@ -120014,6 +120749,25 @@
         "image": "yukyung-park.jpg"
     },
     {
+        "name": "Yun-Hong Chou",
+        "bio": "<p>Hi everyone, I am Alan. I really enjoy cncf's technologies especially kubernetes in the past <3\nhowever, in the future i will like AI more.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "New Taipei City, Taiwan",
+        "linkedin": "https://www.linkedin.com/in/yunhongchou",
+        "twitter": "https://x.com/Chouyunhong",
+        "github": "https://github.com/Coolyupo",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "yun-hong-chou.jpg"
+    },
+    {
         "name": "Yung-Feng, Lin",
         "bio": "<p>I am a cloud infrastructure and Kubernetes engineer based in Taiwan, with hands-on experience operating and troubleshooting Kubernetes environments across on-premises infrastructure and AWS. My specialties include Kubernetes, Amazon EKS, container security, observability, networking, storage, and platform reliability, with a strong interest in technologies across the CNCF ecosystem. I enjoy solving complex infrastructure problems, improving platform stability, and continuously expanding my cloud-native knowledge. I also enjoy sharing practical Kubernetes experience and learning with the broader cloud-native community.</p>",
         "company": "",
@@ -121243,41 +121997,6 @@
         "image": "zhongjie-li.jpg"
     },
     {
-        "name": "zhuangzhewei09",
-        "bio": "",
-        "company": "",
-        "pronouns": "",
-        "location": "",
-        "linkedin": "",
-        "twitter": "",
-        "github": "https://github.com/zhuangzhewei09",
-        "wechat": "",
-        "website": "",
-        "youtube": "",
-        "category": [
-            "Mentee"
-        ],
-        "slack_id": "",
-        "image": "",
-        "mentorships": [
-            {
-                "role": "mentee",
-                "program": "lfx-2026-term3",
-                "organization": "openkruise",
-                "mentors_github_handles": [
-                    "furykerry",
-                    "airanthem"
-                ],
-                "start_date": "2026-09-07",
-                "end_date": "2026-11-27",
-                "project_title": "CNCF - OpenKruise: Build OpenSandbox-Compatible API Adapter Layer (2026 Term 3)",
-                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/03-Sep-Nov/README.md#build-opensandbox-compatible-api-adapter-layer",
-                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/ada1c2fd-8eb7-45a5-8c95-4da156215a59"
-            }
-        ],
-        "lfid": "zhuangzhewei09"
-    },
-    {
         "name": "Zhuoqi Huang",
         "bio": "",
         "company": "",
@@ -121772,6 +122491,41 @@
         "image": "zwivhuya-lucky-khoza.jpg"
     },
     {
+        "name": "chrisdeng",
+        "bio": "",
+        "company": "",
+        "pronouns": "",
+        "location": "",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/a932846905",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "category": [
+            "Mentee"
+        ],
+        "slack_id": "",
+        "image": "chrisdeng.jpg",
+        "mentorships": [
+            {
+                "role": "mentee",
+                "program": "lfx-2026-term1",
+                "organization": "openkruise",
+                "mentors_github_handles": [
+                    "abner-1",
+                    "placeboy"
+                ],
+                "start_date": "2026-03-02",
+                "end_date": "2026-05-29",
+                "project_title": "CNCF - OpenKruise: Progressive ConfigMap inplace reloading (2026 Term 1)",
+                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md#openkruise-progressive-configmap-inplace-reloading",
+                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/174fea66-b624-4642-8b07-5910176bee0d"
+            }
+        ],
+        "lfid": "chrisdeng"
+    },
+    {
         "name": "chuanhao jin",
         "bio": "",
         "company": "",
@@ -121805,6 +122559,41 @@
             }
         ],
         "lfid": "chuanhao"
+    },
+    {
+        "name": "ddc-baiye ddc-baiye",
+        "bio": "",
+        "company": "",
+        "pronouns": "",
+        "location": "",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/ddc-baiye",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "category": [
+            "Mentee"
+        ],
+        "slack_id": "",
+        "image": "ddcbaiye-ddcbaiye.jpg",
+        "mentorships": [
+            {
+                "role": "mentee",
+                "program": "lfx-2026-term1",
+                "organization": "kubeedge",
+                "mentors_github_handles": [
+                    "hongbingzhang",
+                    "shelley-baoyue"
+                ],
+                "start_date": "2026-03-02",
+                "end_date": "2026-05-29",
+                "project_title": "CNCF - KubeEdge: Enable and verify KubeEdge support on RISC-V (2026 Term 1)",
+                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md#enable-and-verify-kubeedge-support-on-risc-v-architecture",
+                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/5f891584-5ffa-4f7c-87ca-765962d2d467"
+            }
+        ],
+        "lfid": "ddcbaiye"
     },
     {
         "name": "deep poharkar",
@@ -122680,6 +123469,75 @@
         "lfid": "pokerfaceSad"
     },
     {
+        "name": "xioshark",
+        "bio": "",
+        "company": "",
+        "pronouns": "",
+        "location": "",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/Xio-Shark",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "category": [
+            "Mentee"
+        ],
+        "slack_id": "",
+        "image": "",
+        "mentorships": [
+            {
+                "role": "mentee",
+                "program": "gsoc-2026",
+                "organization": "openkruise",
+                "mentors_github_handles": [
+                    "airanthem",
+                    "furykerry"
+                ],
+                "start_date": "2026-05-25",
+                "end_date": "2026-08-30",
+                "project_title": "Alternative Progressive Delivery for Deployment in OpenKruise Rollout",
+                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/summerofcode/2026.md#alternative-progressive-delivery-of-deployment-without-changing-strategy-to-recreate",
+                "platform_url": "https://summerofcode.withgoogle.com/organizations/cncf/projects/details/ALTS73J5"
+            }
+        ]
+    },
+    {
+        "name": "xliuqq xliuqq",
+        "bio": "",
+        "company": "",
+        "pronouns": "",
+        "location": "",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/xliuqq",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "category": [
+            "Mentee"
+        ],
+        "slack_id": "",
+        "image": "xliuqq-xliuqq.jpg",
+        "mentorships": [
+            {
+                "role": "mentee",
+                "program": "lfx-2026-term1",
+                "organization": "fluid-cloudnative",
+                "mentors_github_handles": [
+                    "syspretor",
+                    "cheyang"
+                ],
+                "start_date": "2026-03-02",
+                "end_date": "2026-05-29",
+                "project_title": "CNCF - Fluid: Extend cache runtime interface for full data lifecycle (2026 Term 1)",
+                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md#extend-cache-runtime-interface-to-support-full-data-lifecycle-and-in-place-operations",
+                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/44b75328-8f4b-48f0-a4d5-c8c6d5e86a0a"
+            }
+        ],
+        "lfid": "xliuqq"
+    },
+    {
         "name": "yao bing",
         "bio": "",
         "company": "",
@@ -122777,6 +123635,41 @@
             }
         ],
         "lfid": "zhijiayang"
+    },
+    {
+        "name": "zhuangzhewei09",
+        "bio": "",
+        "company": "",
+        "pronouns": "",
+        "location": "",
+        "linkedin": "",
+        "twitter": "",
+        "github": "https://github.com/zhuangzhewei09",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "category": [
+            "Mentee"
+        ],
+        "slack_id": "",
+        "image": "",
+        "mentorships": [
+            {
+                "role": "mentee",
+                "program": "lfx-2026-term3",
+                "organization": "openkruise",
+                "mentors_github_handles": [
+                    "furykerry",
+                    "airanthem"
+                ],
+                "start_date": "2026-09-07",
+                "end_date": "2026-11-27",
+                "project_title": "CNCF - OpenKruise: Build OpenSandbox-Compatible API Adapter Layer (2026 Term 3)",
+                "idea_url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/03-Sep-Nov/README.md#build-opensandbox-compatible-api-adapter-layer",
+                "platform_url": "https://mentorship.lfx.linuxfoundation.org/project/ada1c2fd-8eb7-45a5-8c95-4da156215a59"
+            }
+        ],
+        "lfid": "zhuangzhewei09"
     },
     {
         "name": "Ábel Szabó",
@@ -123103,6 +123996,25 @@
         ],
         "slack_id": "",
         "image": "lukasz-milczarski.jpg"
+    },
+    {
+        "name": "Łukasz Olszak",
+        "bio": "<p>I'm a DevOps Engineer specializing in Kubernetes, OpenShift, Linux, and infrastructure automation. I’m passionate about cloud-native technologies, platform engineering, and the CNCF ecosystem. I focus on building reliable, scalable infrastructure while continuously expanding my expertise and sharing knowledge.</p>",
+        "company": "",
+        "pronouns": "He/Him",
+        "location": "Cieszyn, Silesian Voivodeship, Poland",
+        "linkedin": "https://www.linkedin.com/in/lolszak/",
+        "twitter": "",
+        "github": "https://github.com/olszakl",
+        "wechat": "",
+        "website": "",
+        "youtube": "",
+        "certdirectory": "",
+        "category": [
+            "Kubestronaut"
+        ],
+        "slack_id": "",
+        "image": "lukasz-olszak.jpg"
     },
     {
         "name": "Łukasz Sidorowicz",
