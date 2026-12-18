@@ -554,6 +554,7 @@ repositories:
       koksay: admin
       mfahlandt: admin
       xmudrii: admin
+      k8s-conformance-bot: write
     name: k8s-conformance
   - external_collaborators:
       AudMonte01: admin
